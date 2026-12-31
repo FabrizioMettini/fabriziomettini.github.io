@@ -1,7 +1,33 @@
 body {
-    background-color: #F9F8F6;
+    background-color: #EFE9E3;
+    text-align: center;
+}
+
+li {
+    list-style: none;
+}
+
+a {
+    text-decoration: none;
 }
 
 a:hover {
+    background-color: #D9CFC7;
+}
+
+#projects-container {
+    display: flex;
+    flex-direction: row-reverse;
+    justify-content: space-around;
+}
+
+.projects-item {
     background-color: #EFE9E3;
+    border: 1px solid #C9B59C;
+    border-radius: 20px; 
+    padding: 5%;
+}
+
+.projects-item:hover {
+    background-color: #D9CFC7;
 }
